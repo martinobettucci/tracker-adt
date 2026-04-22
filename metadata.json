@@ -1,0 +1,8 @@
+{
+  "name": "TrailTracker AI",
+  "description": "Plan routes, extract terrain features like ascents and rivers, and visualize tracking data on an interactive map.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
